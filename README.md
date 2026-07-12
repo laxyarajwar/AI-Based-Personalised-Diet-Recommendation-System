@@ -8,8 +8,7 @@ Twilio sandbox only allows registered users for now :(
 
 ```bash
 # 1. Clone the repo
-git clone https://https://github.com/RajwarManas/NutriGram
-cd NutriGram
+https://github.com/laxyarajwar/AI-Based-Personalised-Diet-Recommendation-System.git
 
 # 2. Install dependencies
 pip install -r requirements.txt
